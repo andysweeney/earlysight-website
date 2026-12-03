@@ -1,13 +1,12 @@
 ---
 title: "Can you have a ‘bad intake’? What the data says"
 description: "Sometimes a school has one year that seems more troublesome than others. Is any one factor driving this?"
-image: /assets/bad_class.png
+image: /assets/bad_class.jpg
 image_alt: "A classroom setting"
 caption: "Bad class?"
 ---
 
 > Most schools have one: the year group that comes up again and again in the staffroom. At one secondary academy (Years 7 to 11, >1,000 pupils), that year is Year 9. By early December, Year 9 had 1,396 behaviour codes per 100 pupils, about 14 per pupil. The other four years averaged 813.
-
 > Year 9 also has noticeably more boys than girls, so the explanation seemed obvious. We wanted to know whether it was right.
 It isn't. Year 9's problem is not its boys, a handful of pupils or the kind of pupils it has. It is the cohort itself, and it has been since these pupils arrived in Year 7.
 
